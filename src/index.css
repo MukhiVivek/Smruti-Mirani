@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrolling behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scroll padding to account for fixed header */
+@media (min-width: 768px) {
+  html {
+    scroll-padding-top: 100px;
+  }
+}
+
+/* Smaller scroll padding for mobile */
+@media (max-width: 767px) {
+  html {
+    scroll-padding-top: 80px;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+@keyframes subtle-drift {
+  0% {
+    transform: scale(1.1) translate(0, 0);
+  }
+  50% {
+    transform: scale(1.1) translate(-0.5%, -0.5%);
+  }
+  100% {
+    transform: scale(1.1) translate(0, 0);
+  }
+}
+
+.animate-subtle-drift {
+  animation: subtle-drift 15s ease-in-out infinite;
+}
+
+@keyframes gentle-wave {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-gentle-wave {
+  animation: gentle-wave 3s ease-in-out infinite;
+}
+
+.shadow-glow {
+  box-shadow: 0 0 20px rgba(124, 206, 219, 0.1);
+}
+
+.shadow-glow-coral {
+  box-shadow: 0 0 30px rgba(255, 107, 71, 0.2);
+}
